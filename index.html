@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Well Soon Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card-container">
+        <div class="card">
+            <div class="card-header">
+                <h1>Get Well Soon <span class="friend-name" id="friendName">My Dear Friend</span>! <i class="fas fa-heart"></i></h1>
+                <p>Sending you love and healing energy</p>
+            </div>
+            
+            <div class="animation-container" id="animationContainer">
+                <div class="sun"></div>
+                <!-- Hearts and balloons will be added by JavaScript -->
+            </div>
+            
+            <div class="message-container">
+                <p class="message">Though you may be feeling under the weather right now, remember that each day brings you closer to recovery. Your strength and resilience inspire everyone around you.</p>
+                <p class="message">We're all thinking of you and sending positive vibes your way!</p>
+                <p class="quote">"The greatest healing therapy is friendship and love." — Hubert H. Humphrey</p>
+            </div>
+            
+            <div class="interactive-element">
+                <button onclick="showExtraMessage()">
+                    <i class="fas fa-heart"></i> Send Healing Thoughts
+                </button>
+            </div>
+            
+            <div class="hidden-message" id="hiddenMessage">
+                <p>Remember that this is just a temporary pause in your journey. You have so many beautiful moments ahead, and we can't wait to see you healthy and happy again. Stay strong! 🌈</p>
+            </div>
+            
+            <div class="flowers">
+                <div class="flower">🌼</div>
+                <div class="flower">🌷</div>
+                <div class="flower">🌹</div>
+                <div class="flower">🌸</div>
+            </div>
+            
+            <div class="signature">
+                <p>With love, from all of us who care about you</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
